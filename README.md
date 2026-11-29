@@ -12,6 +12,8 @@
 | 1571 Multi-Speeder V3 manual (hardware, parallel cable, C64/C128 kernals, build instructions, BOM) | [PDF](manuals/en/MultiSpeeder1571_Manual.pdf) | [PDF](manuals/de/MultiSpeeder1571_Handbuch.pdf) |
 | DolphinDos26 manual (operation, commands, MS-Tools) | [DolphinDOS26](https://github.com/FraEgg/DolphinDOS) | [DolphinDOS26](https://github.com/FraEgg/DolphinDOS) |
 | Interactive bill of materials (open in a browser) | [HTML](hardware/bom/v3.3_1571_CPU_THT_DD3_Multi-Speeder_512KB_DIP40-PIA_ibom.html) | [HTML](hardware/bom/v3.3_1571_CPU_THT_DD3_Multi-Speeder_512KB_DIP40-PIA_ibom.html) |
+| Bill of materials with manufacturer part numbers, DigiKey and Mouser links | [CSV](hardware/bom/v3.3_1571_CPU_THT_DD3_Multi-Speeder_512KB_DIP40-PIA.csv) | [CSV](hardware/bom/v3.3_1571_CPU_THT_DD3_Multi-Speeder_512KB_DIP40-PIA.csv) |
+| Order the board at PCBWay (Shared Project) | [Multi-Speeder V3 for the external 1571](https://www.pcbway.com/project/shareproject/Switchless_8x_Multi_Floppy_Speeder_V3_with_512_KB_RAM_for_the_external_Commodore_fed52476.html) | [Multi-Speeder V3 für die externe 1571](https://www.pcbway.com/project/shareproject/Switchless_8x_Multi_Floppy_Speeder_V3_with_512_KB_RAM_for_the_external_Commodore_fed52476.html) |
 
 **Related projects:**
 
@@ -20,6 +22,7 @@
 | Multi-Speeder project: entry page with the basics on the Multi-Speeder V3, DolphinDos26, SpeedDos26 and accessories | [github.com/FraEgg/Switchless-Multi-Speeder-Project](https://github.com/FraEgg/Switchless-Multi-Speeder-Project) |
 | DolphinDOS26: firmware, C64/C128 kernals, MS-Tools, manuals | [github.com/FraEgg/DolphinDOS](https://github.com/FraEgg/DolphinDOS) |
 | Switchless 8x Multi-Floppy-Speeder for the C128DCR (internal 1571) | [github.com/FraEgg/Switchless-Multi-Speeder-Commodore-C128DCR-1571](https://github.com/FraEgg/Switchless-Multi-Speeder-Commodore-C128DCR-1571) |
+| Boards for the C128DCR at PCBWay / Platinen für den C128DCR bei PCBWay | [Switchless 8x Multi-Floppy-Speeder for the C128DCR at PCBWay](https://www.pcbway.com/project/shareproject/Switchless_8x_Multi_Floppy_Speeder_with_32_KB_RAM_Expansion_for_the_Commodore_C1_557a83c8.html) |
 | Switchless 8x Multi-Floppy-Speeder V3 for the 1541 | [github.com/FraEgg/Switchless-Multi-Speeder-Commodore-1541](https://github.com/FraEgg/Switchless-Multi-Speeder-Commodore-1541) |
 | SpeedDos26: kernals for C64 and C128, firmware for 1541 and 1571, manual | [github.com/FraEgg/SpeedDOS](https://github.com/FraEgg/SpeedDOS) |
 
@@ -105,8 +108,8 @@ Details are in the [manual](manuals/en/MultiSpeeder1571_Manual.pdf), chapter 3.1
 | Folder | Content |
 |---|---|
 | [`hardware/gerber`](hardware/gerber) | Gerber files V3.3 (two layers, with PCBWay position file) |
-| [`hardware/schematics`](hardware/schematics) | Schematic and board drawing V3.3 as PDF |
-| [`hardware/bom`](hardware/bom) | Bill of materials V3.3 (CSV, HTML, XLS) and interactive BOM (`_ibom.html`) |
+| [`hardware/schematics`](hardware/schematics) | Schematic (A4) and board drawing (A3) V3.3 as PDF |
+| [`hardware/bom`](hardware/bom) | Bill of materials V3.3 as CSV (manufacturer, part number, DigiKey and Mouser links, sockets) and interactive BOM (`_ibom.html`) |
 | [`hardware/gal`](hardware/gal) | JED file, equations and diagram of the address decoder |
 | [`hardware/atmega328p`](hardware/atmega328p) | Firmware of the microcontroller |
 
@@ -138,7 +141,7 @@ Details are in the [manual](manuals/en/MultiSpeeder1571_Manual.pdf), chapter 3.1
 
 ATmega328P fuse bytes: low `0xFF`, high `0xDE`, extended `0xFD`, lock bits `0xCF`. When programming with the XGecu project file, do not program the EEPROM. The firmware runs unchanged with the 22.1184 MHz crystal. The complete bill of materials with DigiKey and Mouser links, the assembly order, the parallel cable pinout and the installation in the 1571 are in the [manual](manuals/en/MultiSpeeder1571_Manual.pdf), chapters 2, 8 and 9.
 
-**Ordering the boards:** The boards can be made by any common PCB manufacturer from the Gerber files.
+**Ordering the board:** The board can be made by any common PCB manufacturer from the Gerber files, or ordered directly via my project at PCBWay: [Switchless 8x Multi-Floppy-Speeder V3 for the external 1571](https://www.pcbway.com/project/shareproject/Switchless_8x_Multi_Floppy_Speeder_V3_with_512_KB_RAM_for_the_external_Commodore_fed52476.html). The boards for the C128DCR are at [PCBWay](https://www.pcbway.com/project/shareproject/Switchless_8x_Multi_Floppy_Speeder_with_32_KB_RAM_Expansion_for_the_Commodore_C1_557a83c8.html) as well.
 
 ## MS-ROM-Builder (build your own EPROM images)
 
@@ -299,8 +302,8 @@ Einzelheiten stehen im [Handbuch](manuals/de/MultiSpeeder1571_Handbuch.pdf), Kap
 | Ordner | Inhalt |
 |---|---|
 | [`hardware/gerber`](hardware/gerber) | Gerber-Dateien V3.3 (zwei Lagen, mit Bestückungsdatei für PCBWay) |
-| [`hardware/schematics`](hardware/schematics) | Schaltplan und Platinenzeichnung V3.3 als PDF |
-| [`hardware/bom`](hardware/bom) | Stückliste V3.3 (CSV, HTML, XLS) und interaktive Stückliste (`_ibom.html`) |
+| [`hardware/schematics`](hardware/schematics) | Schaltplan (A4) und Platinenzeichnung (A3) V3.3 als PDF |
+| [`hardware/bom`](hardware/bom) | Stückliste V3.3 als CSV (Hersteller, Teilenummer, DigiKey- und Mouser-Links, Sockel) und interaktive Stückliste (`_ibom.html`) |
 | [`hardware/gal`](hardware/gal) | JED-Datei, Gleichungen und Diagramm des Adressdecoders |
 | [`hardware/atmega328p`](hardware/atmega328p) | Firmware des Mikrocontrollers |
 
@@ -327,7 +330,7 @@ Einzelheiten stehen im [Handbuch](manuals/de/MultiSpeeder1571_Handbuch.pdf), Kap
 
 Fuse-Bytes des ATmega328P: Low `0xFF`, High `0xDE`, Extended `0xFD`, Lock-Bits `0xCF`. Beim Programmieren mit der XGecu-Projektdatei das EEPROM nicht mitprogrammieren. Die Firmware läuft unverändert mit dem Quarz 22,1184 MHz. Die vollständige Stückliste mit DigiKey- und Mouser-Links, die Bestückungsreihenfolge, die Belegung des Parallelkabels und der Einbau in die 1571 stehen im [Handbuch](manuals/de/MultiSpeeder1571_Handbuch.pdf), Kapitel 2, 8 und 9.
 
-**Platinen bestellen:** Die Platinen lassen sich aus den Gerber-Dateien bei jedem üblichen Leiterplattenhersteller fertigen.
+**Platine bestellen:** Die Platine lässt sich aus den Gerber-Dateien bei jedem üblichen Leiterplattenhersteller fertigen oder direkt über mein Projekt bei PCBWay bestellen: [Switchless 8x Multi-Floppy-Speeder V3 für die externe 1571](https://www.pcbway.com/project/shareproject/Switchless_8x_Multi_Floppy_Speeder_V3_with_512_KB_RAM_for_the_external_Commodore_fed52476.html). Die Platinen für den C128DCR gibt es ebenfalls bei [PCBWay](https://www.pcbway.com/project/shareproject/Switchless_8x_Multi_Floppy_Speeder_with_32_KB_RAM_Expansion_for_the_Commodore_C1_557a83c8.html).
 
 ## MS-ROM-Builder (EPROM-Abbilder selbst bauen)
 
