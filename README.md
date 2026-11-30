@@ -8,10 +8,10 @@
 
 | | English | Deutsch |
 |---|---|---|
-| MS-ROM-Builder (browser tool for your own EPROM images) | [HTML](rom-builder/MS-ROM-Builder.html) | [HTML](rom-builder/MS-ROM-Builder.html) |
+| MS-ROM-Builder (browser tool for your own EPROM images) | [HTML](https://fraegg.github.io/Switchless-Multi-Speeder-Commodore-1571/rom-builder/MS-ROM-Builder.html) | [HTML](https://fraegg.github.io/Switchless-Multi-Speeder-Commodore-1571/rom-builder/MS-ROM-Builder.html) |
 | 1571 Multi-Speeder V3 manual (hardware, parallel cable, C64/C128 kernals, build instructions, BOM) | [PDF](manuals/en/MultiSpeeder1571_Manual.pdf) | [PDF](manuals/de/MultiSpeeder1571_Handbuch.pdf) |
 | DolphinDos26 manual (operation, commands, MS-Tools) | [DolphinDOS26](https://github.com/FraEgg/DolphinDOS) | [DolphinDOS26](https://github.com/FraEgg/DolphinDOS) |
-| Interactive bill of materials (open in a browser) | [HTML](hardware/bom/v3.3_1571_CPU_THT_DD3_Multi-Speeder_512KB_DIP40-PIA_ibom.html) | [HTML](hardware/bom/v3.3_1571_CPU_THT_DD3_Multi-Speeder_512KB_DIP40-PIA_ibom.html) |
+| Interactive bill of materials (open in a browser) | [HTML](https://fraegg.github.io/Switchless-Multi-Speeder-Commodore-1571/hardware/bom/v3.3_1571_CPU_THT_DD3_Multi-Speeder_512KB_DIP40-PIA_ibom.html) | [HTML](https://fraegg.github.io/Switchless-Multi-Speeder-Commodore-1571/hardware/bom/v3.3_1571_CPU_THT_DD3_Multi-Speeder_512KB_DIP40-PIA_ibom.html) |
 | Bill of materials with manufacturer part numbers, DigiKey and Mouser links | [CSV](hardware/bom/v3.3_1571_CPU_THT_DD3_Multi-Speeder_512KB_DIP40-PIA.csv) | [CSV](hardware/bom/v3.3_1571_CPU_THT_DD3_Multi-Speeder_512KB_DIP40-PIA.csv) |
 | Order the board at PCBWay (Shared Project) | [Multi-Speeder V3 for the external 1571](https://www.pcbway.com/project/shareproject/Switchless_8x_Multi_Floppy_Speeder_V3_with_512_KB_RAM_for_the_external_Commodore_fed52476.html) | [Multi-Speeder V3 für die externe 1571](https://www.pcbway.com/project/shareproject/Switchless_8x_Multi_Floppy_Speeder_V3_with_512_KB_RAM_for_the_external_Commodore_fed52476.html) |
 
@@ -51,17 +51,17 @@ The board and the DOS banks are the same as on the [Multi-Speeder for the C128DC
 
 | File | Goes into | Content |
 |---|---|---|
-| [`C1571_29F040.BIN`](rom/C1571_29F040.BIN) | EPROM U3 of the Multi-Speeder board (29F040, 512 KB) | template: original Commodore DOS 310654-05 (1571) in banks 1, 2, 7 and 8, original DolphinDOS 3 for the 1571 in bank 3, DolphinDos26 in bank 4, SpeedDos26 for the external 1571 in banks 5 and 6 |
-| [`C1571_DOLPHINDOS26.bin`](rom/C1571_DOLPHINDOS26.bin) | EPROM U3, bank 4 (offset `$30000`) | DolphinDos26 for the 1571 (64 KB), for your own EPROM image |
-| [`C64DolphinDos26.bin`](rom/C64DolphinDos26.bin) | kernal socket of the C64 | C64 kernal DolphinDos26 (8 KB) |
-| [`C64IIDolphinDos26.bin`](rom/C64IIDolphinDos26.bin) | combined BASIC/kernal ROM of the C64 II, or ROM 251913 of the C128 (C64 mode) | C64 BASIC and kernal DolphinDos26 (16 KB) |
-| [`C128DolphinDos26-US.BIN`](rom/C128DolphinDos26-US.BIN) | kernal ROM 318020 of the C128 | C128 kernal DolphinDos26 (16 KB, C128 mode), international and USA |
-| [`C128DolphinDos26-DE.BIN`](rom/C128DolphinDos26-DE.BIN) | kernal ROM 318020 of the C128 | C128 kernal DolphinDos26 (16 KB, C128 mode) with the German DIN keyboard driver: the CAPS LOCK key is the ASCII/DIN key |
-| [`C64SpeedDos26.bin`](rom/C64SpeedDos26.bin) | kernal socket of the C64 | C64 kernal SpeedDos26 (8 KB) |
-| [`C64IISpeedDos26.bin`](rom/C64IISpeedDos26.bin) | combined BASIC/kernal ROM of the C64 II, or ROM 251913 of the C128 (C64 mode) | C64 BASIC and kernal SpeedDos26 (16 KB) |
-| [`C128SpeedDos26-EN.bin`](rom/C128SpeedDos26-EN.bin) | kernal ROM 318020 of the C128 | C128 kernal SpeedDos26 (16 KB, C128 mode) with US keyboard |
-| [`C128SpeedDos26-DE.bin`](rom/C128SpeedDos26-DE.bin) | kernal ROM 318020 of the C128 | C128 kernal SpeedDos26 (16 KB, C128 mode) with German keyboard (DIN) |
-| [`ms-tools.d64`](ms-tools/ms-tools.d64) | disk | MS-Tools for testing (`MS-DIAG`) and copying, in C64 mode |
+| [`C1571_29F040.BIN`](rom/C1571_29F040.BIN?raw=true) | EPROM U3 of the Multi-Speeder board (29F040, 512 KB) | template: original Commodore DOS 310654-05 (1571) in banks 1, 2, 7 and 8, original DolphinDOS 3 for the 1571 in bank 3, DolphinDos26 in bank 4, SpeedDos26 for the external 1571 in banks 5 and 6 |
+| [`C1571_DOLPHINDOS26.bin`](rom/C1571_DOLPHINDOS26.bin?raw=true) | EPROM U3, bank 4 (offset `$30000`) | DolphinDos26 for the 1571 (64 KB), for your own EPROM image |
+| [`C64DolphinDos26.bin`](rom/C64DolphinDos26.bin?raw=true) | kernal socket of the C64 | C64 kernal DolphinDos26 (8 KB) |
+| [`C64IIDolphinDos26.bin`](rom/C64IIDolphinDos26.bin?raw=true) | combined BASIC/kernal ROM of the C64 II, or ROM 251913 of the C128 (C64 mode) | C64 BASIC and kernal DolphinDos26 (16 KB) |
+| [`C128DolphinDos26-US.BIN`](rom/C128DolphinDos26-US.BIN?raw=true) | kernal ROM 318020 of the C128 | C128 kernal DolphinDos26 (16 KB, C128 mode), international and USA |
+| [`C128DolphinDos26-DE.BIN`](rom/C128DolphinDos26-DE.BIN?raw=true) | kernal ROM 318020 of the C128 | C128 kernal DolphinDos26 (16 KB, C128 mode) with the German DIN keyboard driver: the CAPS LOCK key is the ASCII/DIN key |
+| [`C64SpeedDos26.bin`](rom/C64SpeedDos26.bin?raw=true) | kernal socket of the C64 | C64 kernal SpeedDos26 (8 KB) |
+| [`C64IISpeedDos26.bin`](rom/C64IISpeedDos26.bin?raw=true) | combined BASIC/kernal ROM of the C64 II, or ROM 251913 of the C128 (C64 mode) | C64 BASIC and kernal SpeedDos26 (16 KB) |
+| [`C128SpeedDos26-EN.bin`](rom/C128SpeedDos26-EN.bin?raw=true) | kernal ROM 318020 of the C128 | C128 kernal SpeedDos26 (16 KB, C128 mode) with US keyboard |
+| [`C128SpeedDos26-DE.bin`](rom/C128SpeedDos26-DE.bin?raw=true) | kernal ROM 318020 of the C128 | C128 kernal SpeedDos26 (16 KB, C128 mode) with German keyboard (DIN) |
+| [`ms-tools.d64`](ms-tools/ms-tools.d64?raw=true) | disk | MS-Tools for testing (`MS-DIAG`) and copying, in C64 mode |
 | [`hardware/gal`](hardware/gal) | GAL ATF16V8B (U7) | address decoder `ATF16V8_PAL_Adressendecoder_V3_0PIA_1571.jed` |
 | [`hardware/atmega328p`](hardware/atmega328p) | ATmega328P (U6) | ROM switcher firmware (`.hex`), source (`.ino`), XGecu project (`.mpj`) |
 
@@ -84,7 +84,7 @@ The DolphinDos26 ROMs are the same as in the [DolphinDOS26](https://github.com/F
 
 - Switch with `OPEN 1,8,15,"I:5@RNROM":CLOSE 1` (or `6@RNROM`). The drive reports `73,SPEEDDOS26   1571,00,00`.
 - **Parallel cable:** SpeedDos26 transfers via the PIA 6821 of the Multi-Speeder at `$5000` – the same connector CN1 and the same cable as for DolphinDos26.
-- **Kernal:** SpeedDos26 needs a SpeedDos26 kernal in the computer: [`C64SpeedDos26.bin`](rom/C64SpeedDos26.bin) (C64), [`C64IISpeedDos26.bin`](rom/C64IISpeedDos26.bin) (C64 II and C64 mode of the C128), for C128 mode [`C128SpeedDos26-DE.bin`](rom/C128SpeedDos26-DE.bin) (German keyboard, DIN) or [`C128SpeedDos26-EN.bin`](rom/C128SpeedDos26-EN.bin) (US keyboard). The kernals address SpeedDos26 drives in parallel, JiffyDOS drives and SD2IEC with JiffyDOS and all other devices serially. Loading shows `LOADING SD:` (parallel cable) or `LOADING JD:` (JiffyDOS); on the C128, burst takes precedence when loading if the drive is in 1571 mode (`LOADING BU:`).
+- **Kernal:** SpeedDos26 needs a SpeedDos26 kernal in the computer: [`C64SpeedDos26.bin`](rom/C64SpeedDos26.bin?raw=true) (C64), [`C64IISpeedDos26.bin`](rom/C64IISpeedDos26.bin?raw=true) (C64 II and C64 mode of the C128), for C128 mode [`C128SpeedDos26-DE.bin`](rom/C128SpeedDos26-DE.bin?raw=true) (German keyboard, DIN) or [`C128SpeedDos26-EN.bin`](rom/C128SpeedDos26-EN.bin?raw=true) (US keyboard). The kernals address SpeedDos26 drives in parallel, JiffyDOS drives and SD2IEC with JiffyDOS and all other devices serially. Loading shows `LOADING SD:` (parallel cable) or `LOADING JD:` (JiffyDOS); on the C128, burst takes precedence when loading if the drive is in 1571 mode (`LOADING BU:`).
 - **Fast loader and file protection:** the fast loader is built into the ROM; `@T:NAME` toggles the protection of a file.
 - **2 MHz:** when the drive detects a SpeedDos26 kernal on the parallel cable, it switches to 1571 mode (2 MHz, double-sided disks) by itself on the first access – on the C128, on the C64 and in the C64 mode of the C128. `@U0>M0` switches back to 1541 mode and locks the automatic switching until `@U0>M1` or a reset releases it again.
 
@@ -145,7 +145,7 @@ ATmega328P fuse bytes: low `0xFF`, high `0xDE`, extended `0xFD`, lock bits `0xCF
 
 ## MS-ROM-Builder (build your own EPROM images)
 
-[`rom-builder/MS-ROM-Builder.html`](rom-builder/MS-ROM-Builder.html) is a browser tool for assembling the 512 KB EPROM image of the 1571 Multi-Speeder in the external 1571 yourself. Download the file and open it in a current browser – no installation, works offline on Windows, macOS and Linux, and the ROM files never leave your computer. The tool contains no ROMs. It is one tool for all three Multi-Speeder boards (1541, external 1571, C128DCR); choose **1571** at the top right.
+[`rom-builder/MS-ROM-Builder.html`](https://fraegg.github.io/Switchless-Multi-Speeder-Commodore-1571/rom-builder/MS-ROM-Builder.html) is a browser tool for assembling the 512 KB EPROM image of the 1571 Multi-Speeder in the external 1571 yourself. The link opens it directly in the browser (GitHub Pages); to use it offline, download the file from the folder [`rom-builder`](rom-builder) and open it in a current browser – no installation, runs on Windows, macOS and Linux, and the ROM files never leave your computer. The tool contains no ROMs. It is one tool for all three Multi-Speeder boards (1541, external 1571, C128DCR); choose **1571** at the top right.
 
 - All eight banks with the slots of the 1571: whole bank (64 KB), DOS ROM `$8000`–`$FFFF` (32 KB) and extra ROM (4 KB). The template `C1571_29F040.BIN` is preset, with DolphinDos26 in bank 4 and SpeedDos26 in banks 5 and 6.
 - Drop your ROM files in: they are assigned by their checksum, or placed directly onto a slot. Finished images can be opened, split into their parts and single banks replaced.
@@ -195,7 +195,7 @@ Verify your download with `sha256sum -c CHECKSUMS.sha256` or `md5sum -c CHECKSUM
 
 ## JiffyDOS licence: please check
 
-The C64 kernals [`C64DolphinDos26.bin`](rom/C64DolphinDos26.bin) and [`C64IIDolphinDos26.bin`](rom/C64IIDolphinDos26.bin) and the C128 kernals [`C128DolphinDos26-US.BIN`](rom/C128DolphinDos26-US.BIN) and [`C128DolphinDos26-DE.BIN`](rom/C128DolphinDos26-DE.BIN) contain JiffyDOS transfer routines that are instruction-identical to a JiffyDOS kernal (C64: JiffyDOS sd2iec kernal, C128: JiffyDOS C128 kernal). The same applies to the SpeedDos26 kernals [`C64SpeedDos26.bin`](rom/C64SpeedDos26.bin), [`C64IISpeedDos26.bin`](rom/C64IISpeedDos26.bin), [`C128SpeedDos26-DE.bin`](rom/C128SpeedDos26-DE.bin) and [`C128SpeedDos26-EN.bin`](rom/C128SpeedDos26-EN.bin): they contain the same transfer routines. The drive template `C1571_29F040.BIN` and the JiffyDOS drive firmware are free of JiffyDOS code; the latter is not included. Jim Brain of RETRO Innovations, which holds the JiffyDOS licence rights, confirmed that publishing the DolphinDos26 kernals on GitHub is fine; this includes the SpeedDos26 kernals. As he describes it, code that implements the same transfer behaviour without being an exact copy needs no licence. If the transfer code is the same, as it is here, he believes the end user would need one.
+The C64 kernals [`C64DolphinDos26.bin`](rom/C64DolphinDos26.bin?raw=true) and [`C64IIDolphinDos26.bin`](rom/C64IIDolphinDos26.bin?raw=true) and the C128 kernals [`C128DolphinDos26-US.BIN`](rom/C128DolphinDos26-US.BIN?raw=true) and [`C128DolphinDos26-DE.BIN`](rom/C128DolphinDos26-DE.BIN?raw=true) contain JiffyDOS transfer routines that are instruction-identical to a JiffyDOS kernal (C64: JiffyDOS sd2iec kernal, C128: JiffyDOS C128 kernal). The same applies to the SpeedDos26 kernals [`C64SpeedDos26.bin`](rom/C64SpeedDos26.bin?raw=true), [`C64IISpeedDos26.bin`](rom/C64IISpeedDos26.bin?raw=true), [`C128SpeedDos26-DE.bin`](rom/C128SpeedDos26-DE.bin?raw=true) and [`C128SpeedDos26-EN.bin`](rom/C128SpeedDos26-EN.bin?raw=true): they contain the same transfer routines. The drive template `C1571_29F040.BIN` and the JiffyDOS drive firmware are free of JiffyDOS code; the latter is not included. Jim Brain of RETRO Innovations, which holds the JiffyDOS licence rights, confirmed that publishing the DolphinDos26 kernals on GitHub is fine; this includes the SpeedDos26 kernals. As he describes it, code that implements the same transfer behaviour without being an exact copy needs no licence. If the transfer code is the same, as it is here, he believes the end user would need one.
 
 **Please check for yourself whether your use calls for an official JiffyDOS licence:** <https://www.jiffydos.com>
 
@@ -245,17 +245,17 @@ Platine und DOS-Bänke entsprechen dem [Multi-Speeder für den C128DCR](https://
 
 | Datei | Kommt in | Inhalt |
 |---|---|---|
-| [`C1571_29F040.BIN`](rom/C1571_29F040.BIN) | EPROM U3 der Multi-Speeder-Platine (29F040, 512 KB) | Vorlage: originales Commodore-DOS 310654-05 (1571) in den Bänken 1, 2, 7 und 8, originales DolphinDOS 3 für die 1571 in Bank 3, DolphinDos26 in Bank 4, SpeedDos26 für die externe 1571 in Bank 5 und 6 |
-| [`C1571_DOLPHINDOS26.bin`](rom/C1571_DOLPHINDOS26.bin) | EPROM U3, Bank 4 (Offset `$30000`) | DolphinDos26 für die 1571 (64 KB), für ein eigenes EPROM-Abbild |
-| [`C64DolphinDos26.bin`](rom/C64DolphinDos26.bin) | Kernal-Sockel des C64 | C64-Kernal DolphinDos26 (8 KB) |
-| [`C64IIDolphinDos26.bin`](rom/C64IIDolphinDos26.bin) | kombiniertes BASIC-/Kernal-ROM des C64 II oder ROM 251913 des C128 (C64-Modus) | C64-BASIC und -Kernal DolphinDos26 (16 KB) |
-| [`C128DolphinDos26-US.BIN`](rom/C128DolphinDos26-US.BIN) | Kernal-ROM 318020 des C128 | C128-Kernal DolphinDos26 (16 KB, C128-Modus), international und USA |
-| [`C128DolphinDos26-DE.BIN`](rom/C128DolphinDos26-DE.BIN) | Kernal-ROM 318020 des C128 | C128-Kernal DolphinDos26 (16 KB, C128-Modus) mit deutschem DIN-Tastaturtreiber: Die CAPS-LOCK-Taste ist die ASCII/DIN-Taste |
-| [`C64SpeedDos26.bin`](rom/C64SpeedDos26.bin) | Kernal-Sockel des C64 | C64-Kernal SpeedDos26 (8 KB) |
-| [`C64IISpeedDos26.bin`](rom/C64IISpeedDos26.bin) | kombiniertes BASIC-/Kernal-ROM des C64 II oder ROM 251913 des C128 (C64-Modus) | C64-BASIC und -Kernal SpeedDos26 (16 KB) |
-| [`C128SpeedDos26-EN.bin`](rom/C128SpeedDos26-EN.bin) | Kernal-ROM 318020 des C128 | C128-Kernal SpeedDos26 (16 KB, C128-Modus) mit US-Tastatur |
-| [`C128SpeedDos26-DE.bin`](rom/C128SpeedDos26-DE.bin) | Kernal-ROM 318020 des C128 | C128-Kernal SpeedDos26 (16 KB, C128-Modus) mit deutscher Tastatur (DIN) |
-| [`ms-tools.d64`](ms-tools/ms-tools.d64) | Diskette | MS-Tools zum Testen (`MS-DIAG`) und Kopieren, im C64-Modus |
+| [`C1571_29F040.BIN`](rom/C1571_29F040.BIN?raw=true) | EPROM U3 der Multi-Speeder-Platine (29F040, 512 KB) | Vorlage: originales Commodore-DOS 310654-05 (1571) in den Bänken 1, 2, 7 und 8, originales DolphinDOS 3 für die 1571 in Bank 3, DolphinDos26 in Bank 4, SpeedDos26 für die externe 1571 in Bank 5 und 6 |
+| [`C1571_DOLPHINDOS26.bin`](rom/C1571_DOLPHINDOS26.bin?raw=true) | EPROM U3, Bank 4 (Offset `$30000`) | DolphinDos26 für die 1571 (64 KB), für ein eigenes EPROM-Abbild |
+| [`C64DolphinDos26.bin`](rom/C64DolphinDos26.bin?raw=true) | Kernal-Sockel des C64 | C64-Kernal DolphinDos26 (8 KB) |
+| [`C64IIDolphinDos26.bin`](rom/C64IIDolphinDos26.bin?raw=true) | kombiniertes BASIC-/Kernal-ROM des C64 II oder ROM 251913 des C128 (C64-Modus) | C64-BASIC und -Kernal DolphinDos26 (16 KB) |
+| [`C128DolphinDos26-US.BIN`](rom/C128DolphinDos26-US.BIN?raw=true) | Kernal-ROM 318020 des C128 | C128-Kernal DolphinDos26 (16 KB, C128-Modus), international und USA |
+| [`C128DolphinDos26-DE.BIN`](rom/C128DolphinDos26-DE.BIN?raw=true) | Kernal-ROM 318020 des C128 | C128-Kernal DolphinDos26 (16 KB, C128-Modus) mit deutschem DIN-Tastaturtreiber: Die CAPS-LOCK-Taste ist die ASCII/DIN-Taste |
+| [`C64SpeedDos26.bin`](rom/C64SpeedDos26.bin?raw=true) | Kernal-Sockel des C64 | C64-Kernal SpeedDos26 (8 KB) |
+| [`C64IISpeedDos26.bin`](rom/C64IISpeedDos26.bin?raw=true) | kombiniertes BASIC-/Kernal-ROM des C64 II oder ROM 251913 des C128 (C64-Modus) | C64-BASIC und -Kernal SpeedDos26 (16 KB) |
+| [`C128SpeedDos26-EN.bin`](rom/C128SpeedDos26-EN.bin?raw=true) | Kernal-ROM 318020 des C128 | C128-Kernal SpeedDos26 (16 KB, C128-Modus) mit US-Tastatur |
+| [`C128SpeedDos26-DE.bin`](rom/C128SpeedDos26-DE.bin?raw=true) | Kernal-ROM 318020 des C128 | C128-Kernal SpeedDos26 (16 KB, C128-Modus) mit deutscher Tastatur (DIN) |
+| [`ms-tools.d64`](ms-tools/ms-tools.d64?raw=true) | Diskette | MS-Tools zum Testen (`MS-DIAG`) und Kopieren, im C64-Modus |
 | [`hardware/gal`](hardware/gal) | GAL ATF16V8B (U7) | Adressdecoder `ATF16V8_PAL_Adressendecoder_V3_0PIA_1571.jed` |
 | [`hardware/atmega328p`](hardware/atmega328p) | ATmega328P (U6) | Firmware des ROM-Umschalters (`.hex`), Quelltext (`.ino`), XGecu-Projekt (`.mpj`) |
 
@@ -278,7 +278,7 @@ Die DolphinDos26-ROMs sind dieselben wie im Release von [DolphinDOS26](https://g
 
 - Umschalten mit `OPEN 1,8,15,"I:5@RNROM":CLOSE 1` (oder `6@RNROM`). Das Laufwerk meldet sich mit `73,SPEEDDOS26   1571,00,00`.
 - **Parallelkabel:** SpeedDos26 überträgt über den PIA 6821 des Multi-Speeders bei `$5000` – derselbe Anschluss CN1 und dasselbe Kabel wie für DolphinDos26.
-- **Kernal:** Zu SpeedDos26 gehört ein SpeedDos26-Kernal im Rechner: [`C64SpeedDos26.bin`](rom/C64SpeedDos26.bin) (C64), [`C64IISpeedDos26.bin`](rom/C64IISpeedDos26.bin) (C64 II und C64-Modus des C128), für den C128-Modus [`C128SpeedDos26-DE.bin`](rom/C128SpeedDos26-DE.bin) (deutsche Tastatur, DIN) oder [`C128SpeedDos26-EN.bin`](rom/C128SpeedDos26-EN.bin) (US-Tastatur). Die Kernals sprechen SpeedDos26-Laufwerke parallel, JiffyDOS-Laufwerke und SD2IEC mit JiffyDOS und alle anderen Geräte seriell an. Beim Laden erscheint `LOADING SD:` (Parallelkabel) oder `LOADING JD:` (JiffyDOS); am C128 hat Burst beim Laden Vorrang, wenn das Laufwerk im 1571-Modus ist (`LOADING BU:`).
+- **Kernal:** Zu SpeedDos26 gehört ein SpeedDos26-Kernal im Rechner: [`C64SpeedDos26.bin`](rom/C64SpeedDos26.bin?raw=true) (C64), [`C64IISpeedDos26.bin`](rom/C64IISpeedDos26.bin?raw=true) (C64 II und C64-Modus des C128), für den C128-Modus [`C128SpeedDos26-DE.bin`](rom/C128SpeedDos26-DE.bin?raw=true) (deutsche Tastatur, DIN) oder [`C128SpeedDos26-EN.bin`](rom/C128SpeedDos26-EN.bin?raw=true) (US-Tastatur). Die Kernals sprechen SpeedDos26-Laufwerke parallel, JiffyDOS-Laufwerke und SD2IEC mit JiffyDOS und alle anderen Geräte seriell an. Beim Laden erscheint `LOADING SD:` (Parallelkabel) oder `LOADING JD:` (JiffyDOS); am C128 hat Burst beim Laden Vorrang, wenn das Laufwerk im 1571-Modus ist (`LOADING BU:`).
 - **Schnelllader und Dateischutz:** Der Schnelllader ist fest im ROM; `@T:NAME` schaltet den Dateischutz einer Datei um.
 - **2 MHz:** Erkennt das Laufwerk einen SpeedDos26-Kernal am Parallelkabel, schaltet es beim ersten Zugriff selbst in den 1571-Modus (2 MHz, doppelseitige Disketten) – am C128, am C64 und im C64-Modus des C128. `@U0>M0` schaltet in den 1541-Modus zurück und sperrt das automatische Umschalten, bis `@U0>M1` oder ein Reset es wieder freigibt.
 
@@ -334,7 +334,7 @@ Fuse-Bytes des ATmega328P: Low `0xFF`, High `0xDE`, Extended `0xFD`, Lock-Bits `
 
 ## MS-ROM-Builder (EPROM-Abbilder selbst bauen)
 
-[`rom-builder/MS-ROM-Builder.html`](rom-builder/MS-ROM-Builder.html) ist ein Browser-Tool, mit dem sich das 512-KB-EPROM-Abbild des 1571 Multi-Speeders in der externen 1571 selbst zusammenstellen lässt. Die Datei herunterladen und in einem aktuellen Browser öffnen – ohne Installation, offline unter Windows, macOS und Linux, und die ROM-Dateien verlassen den Rechner nicht. Das Tool enthält keine ROMs. Es ist ein Tool für alle drei Multi-Speeder-Platinen (1541, externe 1571, C128DCR); oben rechts **1571** wählen.
+[`rom-builder/MS-ROM-Builder.html`](https://fraegg.github.io/Switchless-Multi-Speeder-Commodore-1571/rom-builder/MS-ROM-Builder.html) ist ein Browser-Tool, mit dem sich das 512-KB-EPROM-Abbild des 1571 Multi-Speeders in der externen 1571 selbst zusammenstellen lässt. Der Link öffnet es direkt im Browser (GitHub Pages); für die Offline-Nutzung die Datei aus dem Ordner [`rom-builder`](rom-builder) herunterladen und in einem aktuellen Browser öffnen – ohne Installation, unter Windows, macOS und Linux, und die ROM-Dateien verlassen den Rechner nicht. Das Tool enthält keine ROMs. Es ist ein Tool für alle drei Multi-Speeder-Platinen (1541, externe 1571, C128DCR); oben rechts **1571** wählen.
 
 - Alle acht Bänke mit den Steckplätzen der 1571: ganze Bank (64 KB), DOS-ROM `$8000`–`$FFFF` (32 KB) und Zusatz-ROM (4 KB). Die Vorlage `C1571_29F040.BIN` ist voreingestellt, mit DolphinDos26 in Bank 4 und SpeedDos26 in Bank 5 und 6.
 - ROM-Dateien hineinziehen: Sie werden über ihre Prüfsumme zugeordnet oder direkt auf einen Steckplatz gelegt. Fertige Abbilder lassen sich öffnen, in ihre Teile zerlegen und einzelne Bänke tauschen.
@@ -382,7 +382,7 @@ Den Download prüfen mit `sha256sum -c CHECKSUMS.sha256` oder `md5sum -c CHECKSU
 
 ## JiffyDOS-Lizenz: bitte prüfen
 
-Die C64-Kernals [`C64DolphinDos26.bin`](rom/C64DolphinDos26.bin) und [`C64IIDolphinDos26.bin`](rom/C64IIDolphinDos26.bin) sowie die C128-Kernals [`C128DolphinDos26-US.BIN`](rom/C128DolphinDos26-US.BIN) und [`C128DolphinDos26-DE.BIN`](rom/C128DolphinDos26-DE.BIN) enthalten JiffyDOS-Übertragungsroutinen, die befehlsgleich aus einem JiffyDOS-Kernal stammen (C64: JiffyDOS-sd2iec-Kernal, C128: JiffyDOS-C128-Kernal). Dasselbe gilt für die SpeedDos26-Kernals [`C64SpeedDos26.bin`](rom/C64SpeedDos26.bin), [`C64IISpeedDos26.bin`](rom/C64IISpeedDos26.bin), [`C128SpeedDos26-DE.bin`](rom/C128SpeedDos26-DE.bin) und [`C128SpeedDos26-EN.bin`](rom/C128SpeedDos26-EN.bin): Sie enthalten dieselben Übertragungsroutinen. Die Laufwerks-Vorlage `C1571_29F040.BIN` enthält keinen JiffyDOS-Code; die JiffyDOS-Firmware für das Laufwerk ist nicht enthalten. Jim Brain von RETRO Innovations, das die JiffyDOS-Lizenzrechte hält, hat die Veröffentlichung der DolphinDos26-Kernals auf GitHub erlaubt; das schließt die SpeedDos26-Kernals ein. Nach seiner Beschreibung ist für Code, der dasselbe Übertragungsverhalten umsetzt, aber keine genaue Kopie ist, keine Lizenz nötig. Ist der Übertragungscode gleich, wie hier, wäre nach seiner Einschätzung beim Endnutzer eine Lizenz erforderlich.
+Die C64-Kernals [`C64DolphinDos26.bin`](rom/C64DolphinDos26.bin?raw=true) und [`C64IIDolphinDos26.bin`](rom/C64IIDolphinDos26.bin?raw=true) sowie die C128-Kernals [`C128DolphinDos26-US.BIN`](rom/C128DolphinDos26-US.BIN?raw=true) und [`C128DolphinDos26-DE.BIN`](rom/C128DolphinDos26-DE.BIN?raw=true) enthalten JiffyDOS-Übertragungsroutinen, die befehlsgleich aus einem JiffyDOS-Kernal stammen (C64: JiffyDOS-sd2iec-Kernal, C128: JiffyDOS-C128-Kernal). Dasselbe gilt für die SpeedDos26-Kernals [`C64SpeedDos26.bin`](rom/C64SpeedDos26.bin?raw=true), [`C64IISpeedDos26.bin`](rom/C64IISpeedDos26.bin?raw=true), [`C128SpeedDos26-DE.bin`](rom/C128SpeedDos26-DE.bin?raw=true) und [`C128SpeedDos26-EN.bin`](rom/C128SpeedDos26-EN.bin?raw=true): Sie enthalten dieselben Übertragungsroutinen. Die Laufwerks-Vorlage `C1571_29F040.BIN` enthält keinen JiffyDOS-Code; die JiffyDOS-Firmware für das Laufwerk ist nicht enthalten. Jim Brain von RETRO Innovations, das die JiffyDOS-Lizenzrechte hält, hat die Veröffentlichung der DolphinDos26-Kernals auf GitHub erlaubt; das schließt die SpeedDos26-Kernals ein. Nach seiner Beschreibung ist für Code, der dasselbe Übertragungsverhalten umsetzt, aber keine genaue Kopie ist, keine Lizenz nötig. Ist der Übertragungscode gleich, wie hier, wäre nach seiner Einschätzung beim Endnutzer eine Lizenz erforderlich.
 
 **Bitte prüfe selbst, ob du wegen der Nutzung eine offizielle JiffyDOS-Lizenz erwerben solltest:** <https://www.jiffydos.com>
 
