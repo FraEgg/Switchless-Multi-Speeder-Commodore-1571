@@ -220,7 +220,8 @@ const KNOWN = {
   'f9158328494b3e269f86ef419792c2e5': { de: 'CBM DOS V3.1 1571CR (318047-01)', en: 'CBM DOS V3.1 1571CR (318047-01)', fam: 'cbm' },
   'dae964d64b7843ff86c008d396dda208': { de: 'CBM DOS 1571 (310654-05)', en: 'CBM DOS 1571 (310654-05)', fam: 'cbm' },
   'e39a154877cc3a1a893688bc8cabccf2': { de: 'DolphinDOS 3 für die 1571 (Original)', en: 'DolphinDOS 3 for the 1571 (original)', fam: 'dd3' },
-  '947041a25c15acaa979fa87181f07ab1': { de: 'C1571DolphinDos26', en: 'C1571DolphinDos26', fam: 'dd26' },
+  'af51a4ce471821b8465b7565b554a60e': { de: 'C1571DolphinDos26', en: 'C1571DolphinDos26', fam: 'dd26' },
+  '947041a25c15acaa979fa87181f07ab1': { de: 'C1571DolphinDos26 (ältere Fassung)', en: 'C1571DolphinDos26 (older version)', fam: 'dd26' },
   'a1a1bf9e5ba2ea91dc35b807fc56e8ca': { de: 'C1571DolphinDos26 (ältere Fassung)', en: 'C1571DolphinDos26 (older version)', fam: 'dd26' },
   'f593f5efcb714819b22db6ca6536a97d': { de: 'C1571DolphinDos26 (ältere Fassung)', en: 'C1571DolphinDos26 (older version)', fam: 'dd26' },
   'eb1d93539eeb094e835dfcab35f0a100': { de: 'C1571DolphinDos26 (ältere Fassung ohne ROM-Prüfsumme)', en: 'C1571DolphinDos26 (older version without ROM checksum)', fam: 'dd26' },
@@ -271,8 +272,10 @@ const TEMPLATE_MD5 = {
   '7820ccc6b8de4a6f3b8dad44669afcf3': 'C128DCR_KERNAL_29F040-US.BIN',
   '38cb007b121e3f2316c00958757e07fa': 'C1541_29F040.BIN',
   '8d06a682a47c2402fff6422092f2742a': 'C1541_29F040.BIN (SpeedDos26)',
+  '102fcad28678ec345854ecae45578afe': 'C1571_29F040.BIN',
   '5c58239c28425845a8160742f567ad0b': 'C1571_29F040.BIN',
   'c256b65ddb72f610117e9a802460a51e': 'C1571_29F040.BIN',
+  '00b06291cd6082889214e3b80be5d099': 'C1571_C128DCR_29F040.BIN',
   'a4d7014fcf230a757e31d140ab116485': 'C1571_C128DCR_29F040.BIN',
   '38ee5116948f57ab453f667a1b50e0d9': 'C1571_C128DCR_29F040.BIN',
   '560a64c8c1c29b963ee735c7c11a5dd0': 'C128DCR_KERNAL_29F040-DE.BIN',
@@ -316,7 +319,7 @@ function u3Template() {
   const sd26 = [['S32', 'C1571CRSpeedDOS26.bin', '5a21ec117f0393083159fb575ee38118']];
   return { name: 'C1571_C128DCR_29F040.BIN', banks: [cbm, cbm,
     [['S32', '1571-DolphinDos3.ROM.BIN', 'e39a154877cc3a1a893688bc8cabccf2']],
-    [['S64', 'C1571_DOLPHINDOS26.bin', '947041a25c15acaa979fa87181f07ab1']], sd26, sd26, cbm, cbm] };
+    [['S64', 'C1571_DOLPHINDOS26.bin', 'af51a4ce471821b8465b7565b554a60e']], sd26, sd26, cbm, cbm] };
 }
 
 // 1541 Multi-Speeder: variant 'STD' = template of the hardware project, 'SD26' = with SpeedDos26 in bank 3
@@ -335,7 +338,7 @@ function d71Template() {
   const sd26 = [['S32', 'C1571SpeedDOS26.bin', '265bbd9ed1f8e0a53ac78944937bd637']];
   return { name: 'C1571_29F040.BIN', banks: [cbm, cbm,
     [['S32', '1571-DolphinDos3.ROM.BIN', 'e39a154877cc3a1a893688bc8cabccf2']],
-    [['S64', 'C1571_DOLPHINDOS26.bin', '947041a25c15acaa979fa87181f07ab1']], sd26, sd26, cbm, cbm] };
+    [['S64', 'C1571_DOLPHINDOS26.bin', 'af51a4ce471821b8465b7565b554a60e']], sd26, sd26, cbm, cbm] };
 }
 
 // State of one EPROM: banks[0..7] = { mode: 'own'|'copy'|'empty', copyOf, slots: {id: {file, expect}} }
@@ -492,7 +495,7 @@ function checkState(state, other) {
   if (!msgs.some(m => m.lvl === 'err' || m.lvl === 'warn')) msgs.unshift({ lvl: 'ok', key: 'm_allok', args: [] });
   return { msgs, img, md5: md5(img) };
 }
-const VERSION = '2.2';
+const VERSION = '2.3';
 function projectOf(states, extra) {
   const t = {};
   for (const k in states) t[k] = { outName: states[k].outName, banks: states[k].banks.map(b => ({ mode: b.mode, copyOf: b.copyOf,

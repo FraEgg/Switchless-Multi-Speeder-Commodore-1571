@@ -63,7 +63,7 @@ The board and the DOS banks are the same as on the [Multi-Speeder for the C128DC
 | [`C128SpeedDos26-DE.bin`](rom/C128SpeedDos26-DE.bin?raw=true) | kernal ROM 318020 of the C128 | C128 kernal SpeedDos26 (16 KB, C128 mode) with German keyboard (DIN) |
 | [`ms-tools.d64`](ms-tools/ms-tools.d64?raw=true) | disk | MS-Tools for testing (`MS-DIAG`) and copying, in C64 mode |
 | [`hardware/gal`](hardware/gal) | GAL ATF16V8B (U7) | address decoder `ATF16V8_PAL_Adressendecoder_V3_0PIA_1571.jed` |
-| [`hardware/atmega328p`](hardware/atmega328p) | ATmega328P (U6) | ROM switcher firmware (`.hex`), source (`.ino`), XGecu project (`.mpj`) |
+| [`hardware/atmega328p`](hardware/atmega328p) | ATmega328P (U6) | ROM switcher firmware 2.3 for a 16 MHz and a 20 MHz crystal (`.hex`), source (`.ino`), XGecu projects (`.mpj`) |
 
 The DolphinDos26 ROMs are the same as in the [DolphinDOS26](https://github.com/FraEgg/DolphinDOS) release. `C1571_29F040.BIN` is a ready-made template for the EPROM of the Multi-Speeder board: in banks 1, 2, 7 and 8 the 32 KB Commodore DOS, in bank 3 the 32 KB DolphinDOS 3 and in banks 5 and 6 the 32 KB SpeedDos26 ROM `C1571SpeedDOS26` sit in the upper half (bank start + `$8000`), the lower half is `$FF`; only bank 4 holds the complete 64 KB of DolphinDos26. Program it as it is, or replace single banks with other DOS versions. Banks 3 and 4 are identical to the C128DCR template.
 
@@ -139,7 +139,7 @@ Details are in the [manual](manuals/en/MultiSpeeder1571_Manual.pdf), chapter 3.1
 | J2 | solder jumper, three pads | EPROM type: 29F040 and SST39SF040 pad 1–2, 27C040 pad 2–3 |
 | J4 RESET TYPE | solder jumper, closed | closed: the microcontroller resets the drive when switching (default) |
 
-ATmega328P fuse bytes: low `0xFF`, high `0xDE`, extended `0xFD`, lock bits `0xCF`. When programming with the XGecu project file, do not program the EEPROM. The firmware runs unchanged with the 22.1184 MHz crystal. The complete bill of materials with DigiKey and Mouser links, the assembly order, the parallel cable pinout and the installation in the 1571 are in the [manual](manuals/en/MultiSpeeder1571_Manual.pdf), chapters 2, 8 and 9.
+ATmega328P fuse bytes: low `0xFF`, high `0xDE`, extended `0xFD`, lock bits `0xCF`. When programming with the XGecu project file, do not program the EEPROM. The firmware file has to match the crystal Y1 (16 or 20 MHz); the 20 MHz file runs unchanged with the 22.1184 MHz crystal. The complete bill of materials with DigiKey and Mouser links, the assembly order, the parallel cable pinout and the installation in the 1571 are in the [manual](manuals/en/MultiSpeeder1571_Manual.pdf), chapters 2, 8 and 9.
 
 **Ordering the board:** The board can be made by any common PCB manufacturer from the Gerber files, or ordered directly via my project at PCBWay: [Switchless 8x Multi-Floppy-Speeder V3 for the external 1571](https://www.pcbway.com/project/shareproject/Switchless_8x_Multi_Floppy_Speeder_V3_with_512_KB_RAM_for_the_external_Commodore_fed52476.html). The boards for the C128DCR are at [PCBWay](https://www.pcbway.com/project/shareproject/Switchless_8x_Multi_Floppy_Speeder_with_32_KB_RAM_Expansion_for_the_Commodore_C1_557a83c8.html) as well.
 
@@ -257,7 +257,7 @@ Platine und DOS-Bänke entsprechen dem [Multi-Speeder für den C128DCR](https://
 | [`C128SpeedDos26-DE.bin`](rom/C128SpeedDos26-DE.bin?raw=true) | Kernal-ROM 318020 des C128 | C128-Kernal SpeedDos26 (16 KB, C128-Modus) mit deutscher Tastatur (DIN) |
 | [`ms-tools.d64`](ms-tools/ms-tools.d64?raw=true) | Diskette | MS-Tools zum Testen (`MS-DIAG`) und Kopieren, im C64-Modus |
 | [`hardware/gal`](hardware/gal) | GAL ATF16V8B (U7) | Adressdecoder `ATF16V8_PAL_Adressendecoder_V3_0PIA_1571.jed` |
-| [`hardware/atmega328p`](hardware/atmega328p) | ATmega328P (U6) | Firmware des ROM-Umschalters (`.hex`), Quelltext (`.ino`), XGecu-Projekt (`.mpj`) |
+| [`hardware/atmega328p`](hardware/atmega328p) | ATmega328P (U6) | Firmware 2.3 des ROM-Umschalters für den Quarz 16 MHz und 20 MHz (`.hex`), Quelltext (`.ino`), XGecu-Projekte (`.mpj`) |
 
 Die DolphinDos26-ROMs sind dieselben wie im Release von [DolphinDOS26](https://github.com/FraEgg/DolphinDOS). `C1571_29F040.BIN` ist eine fertige Vorlage für das EPROM der Multi-Speeder-Platine: In den Bänken 1, 2, 7 und 8 liegt das 32 KB große Commodore-DOS, in Bank 3 das 32 KB große DolphinDOS 3 und in Bank 5 und 6 das 32 KB große SpeedDos26-ROM `C1571SpeedDOS26` in der oberen Hälfte (Bankanfang + `$8000`), die untere Hälfte ist `$FF`; nur Bank 4 enthält die vollen 64 KB von DolphinDos26. Sie kann direkt gebrannt werden, einzelne Bänke lassen sich durch andere DOS-Versionen ersetzen. Bank 3 und 4 sind identisch mit der Vorlage des C128DCR.
 
@@ -328,7 +328,7 @@ Einzelheiten stehen im [Handbuch](manuals/de/MultiSpeeder1571_Handbuch.pdf), Kap
 | J2 | Lötbrücke, drei Pads | EPROM-Typ: 29F040 und SST39SF040 Pad 1–2, 27C040 Pad 2–3 |
 | J4 RESET TYPE | Lötbrücke, geschlossen | geschlossen: Der Mikrocontroller setzt das Laufwerk beim Umschalten zurück (Standard) |
 
-Fuse-Bytes des ATmega328P: Low `0xFF`, High `0xDE`, Extended `0xFD`, Lock-Bits `0xCF`. Beim Programmieren mit der XGecu-Projektdatei das EEPROM nicht mitprogrammieren. Die Firmware läuft unverändert mit dem Quarz 22,1184 MHz. Die vollständige Stückliste mit DigiKey- und Mouser-Links, die Bestückungsreihenfolge, die Belegung des Parallelkabels und der Einbau in die 1571 stehen im [Handbuch](manuals/de/MultiSpeeder1571_Handbuch.pdf), Kapitel 2, 8 und 9.
+Fuse-Bytes des ATmega328P: Low `0xFF`, High `0xDE`, Extended `0xFD`, Lock-Bits `0xCF`. Beim Programmieren mit der XGecu-Projektdatei das EEPROM nicht mitprogrammieren. Die Firmware-Datei muss zum Quarz Y1 passen (16 oder 20 MHz); die 20-MHz-Datei läuft unverändert mit dem Quarz 22,1184 MHz. Die vollständige Stückliste mit DigiKey- und Mouser-Links, die Bestückungsreihenfolge, die Belegung des Parallelkabels und der Einbau in die 1571 stehen im [Handbuch](manuals/de/MultiSpeeder1571_Handbuch.pdf), Kapitel 2, 8 und 9.
 
 **Platine bestellen:** Die Platine lässt sich aus den Gerber-Dateien bei jedem üblichen Leiterplattenhersteller fertigen oder direkt über mein Projekt bei PCBWay bestellen: [Switchless 8x Multi-Floppy-Speeder V3 für die externe 1571](https://www.pcbway.com/project/shareproject/Switchless_8x_Multi_Floppy_Speeder_V3_with_512_KB_RAM_for_the_external_Commodore_fed52476.html). Die Platinen für den C128DCR gibt es ebenfalls bei [PCBWay](https://www.pcbway.com/project/shareproject/Switchless_8x_Multi_Floppy_Speeder_with_32_KB_RAM_Expansion_for_the_Commodore_C1_557a83c8.html).
 
